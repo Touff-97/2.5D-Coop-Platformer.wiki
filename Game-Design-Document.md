@@ -6,6 +6,8 @@
 * Platformer's
 * Metroidvania's
 
+***
+
 ### Player Characters
 
 ***
@@ -21,6 +23,8 @@ Player 2: *Placeholder*
 * Struggles to jump
 * Can carry heavy loads
 * Vaults up obstacles
+
+***
 
 ### Controls
 
@@ -53,6 +57,8 @@ Player 2: *Placeholder*
 * 0 numpad - Save
 * Control key - Switch
 
+***
+
 ### Scene Elements
 
 ***
@@ -82,6 +88,8 @@ Pause menu
 
 Win menu
 
+***
+
 ### Scoring
 
 ***
@@ -93,6 +101,8 @@ To 100% a level you'll have to collect the collectibles dropped throughout the l
 * Paper boats, 5.000 points
 * Monument piece, 10.000 points
 
+***
+
 ### Saving/Loading
 
 ***
@@ -100,6 +110,8 @@ To 100% a level you'll have to collect the collectibles dropped throughout the l
 When the game is loaded, try to load from a checkpoint tracker.
 
 When the game is closed, save any collectibles gained and checkpoint position.
+
+***
 
 ### Sounds
 
@@ -112,6 +124,8 @@ Queue sounds for:
 * Level 100% clear sound
 * Transition sound
 * Menu button sound, pressed, hover
+
+***
 
 ### Animations
 
