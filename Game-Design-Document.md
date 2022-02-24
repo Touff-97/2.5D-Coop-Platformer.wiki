@@ -1,7 +1,5 @@
 ## Game Design Document
 
-***
-
 *Placeholder* is a 2.5D, coop-platformer game inspired by:
 * Fireboy and Watergirl
 * Lego videogames
