@@ -1,10 +1,10 @@
 ## Game Design Document
 
 *Placeholder* is a 2.5D, coop-platformer game inspired by:
-* Fireboy and Watergirl
-* Lego videogames
-* Platformer's
-* Metroidvania's
+* [Fireboy and Watergirl](https://www.wikidata.org/wiki/Q71376572)
+* [Lego videogames](https://es.wikipedia.org/wiki/Lego_Indiana_Jones:_The_Original_Adventures)
+* [Platformer's](https://es.wikipedia.org/wiki/Videojuego_de_plataformas)
+* [Metroidvania's](https://es.wikipedia.org/wiki/Metroidvania)
 
 ***
 
