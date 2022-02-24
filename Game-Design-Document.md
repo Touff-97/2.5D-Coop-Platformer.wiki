@@ -1,4 +1,4 @@
-##Game Design Document
+## Game Design Document
 
 ***
 
@@ -34,7 +34,7 @@ Player 2: *Placeholder*
 * Left Stick Right - Move right
 * A button - Jump
 * B button - Action
-* X button - Physics checkpoint placer
+* X button - Save
 * Y button - Switch
 
 #### Keyboard Scheme - Player 1
@@ -43,7 +43,7 @@ Player 2: *Placeholder*
 * D key - Move tight
 * W key - Jump
 * E key - Action
-* Q key - Physics checkpoint placer
+* Q key - Save
 * F key - Switch
 
 #### Keyboard Scheme - Player 2
@@ -52,7 +52,7 @@ Player 2: *Placeholder*
 * Right arrow - Move tight
 * Up arrow - Jump
 * Shift key - Action
-* 0 numpad - *Physics checkpoint placer
+* 0 numpad - Save
 * Control key - Switch
 
 ### Scene Elements
@@ -63,7 +63,7 @@ Two player characters controlled by a single person (by switching between them) 
 
 Platforms that form the level, static, moving, one-way...
 
-Camara that stays in between both characters, or favours the active players
+Camera that stays in between both characters, or favours the active players
 
 Collectibles:
 
@@ -90,7 +90,7 @@ Win menu
 
 To 100% a level you'll have to collect the collectibles dropped throughout the levels.
 
-* Coins, 25-1.000 point
+* Coins, 250-1.000 point
 * Tokens, 2.500 points
 * Paper boats, 5.000 points
 * Monument piece, 10.000 points
@@ -101,4 +101,22 @@ To 100% a level you'll have to collect the collectibles dropped throughout the l
 
 When the game is loaded, try to load from a checkpoint tracker.
 
-When the game is closed, save any collectibles gained and checkpoint position
+When the game is closed, save any collectibles gained and checkpoint position.
+
+### Sounds
+
+***
+
+Queue sounds for:
+* Background music loop per level
+* Collect sound per collectible
+* On button pressed sounds per action
+* Level 100% clear sound
+* Transition sound
+* Menu button sound, pressed, hover
+
+### Animations
+
+***
+
+Player animations, jumping, falling, wall-sliding, walking, idle...
