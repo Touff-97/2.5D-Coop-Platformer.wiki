@@ -12,11 +12,11 @@
 
 ***
 
-Player 1: *Placeholder*
-* Shorter in height
-* Stronger jump
-* Can wall-jump
-* Kicks stuff
+- [ ] Player 1: *Placeholder*
+    - [ ] Shorter in height
+    - [ ] Stronger jump
+    - [ ] Can wall-jump
+    - [ ] Kicks stuff
 
 Player 2: *Placeholder*
 * Taller in height
