@@ -1,6 +1,6 @@
 ## Game Design Document
 
-Progress: 22/59 <br /> ![](https://us-central1-progress-markdown.cloudfunctions.net/progress/37)
+Progress: 22/59 <br/><br/> ![](https://us-central1-progress-markdown.cloudfunctions.net/progress/37)
 
 *Placeholder* is a 2.5D, coop-platformer game inspired by:
 * [Fireboy and Watergirl](https://www.wikidata.org/wiki/Q71376572)
