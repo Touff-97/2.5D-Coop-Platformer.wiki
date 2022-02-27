@@ -13,16 +13,16 @@
 ***
 
 - [ ] Player 1: *Placeholder*
-    - [ ] Shorter in height
-    - [ ] Stronger jump
-    - [ ] Can wall-jump
-    - [ ] Kicks stuff
+  - [ ] Shorter in height
+  - [x] Stronger jump
+  - [ ] Can wall-jump
+  - [ ] Kicks stuff
 
-Player 2: *Placeholder*
-* Taller in height
-* Struggles to jump
-* Can carry heavy loads
-* Vaults up obstacles
+- [ ] Player 2: *Placeholder*
+  - [ ] Taller in height
+  - [x] Struggles to jump
+  - [ ] Can carry heavy loads
+  - [ ] Vaults up obstacles
 
 ***
 
@@ -31,31 +31,31 @@ Player 2: *Placeholder*
 ***
 
 #### Controller Scheme
-* Start button - Join and connect
-* Left Stick Left - Move left
-* Left Stick Right - Move right
-* A button - Jump
-* B button - Action
-* X button - Save
-* Y button - Switch
+- [x] Start button - Join and connect
+- [x] Left Stick Left - Move left
+- [x] Left Stick Right - Move right
+- [x] A button - Jump
+- [ ] B button - Action
+- [ ] X button - Save
+- [x] Y button - Switch
 
 #### Keyboard Scheme - Player 1
-* Space bar - Join and connect
-* A key - Move left
-* D key - Move tight
-* W key - Jump
-* E key - Action
-* Q key - Save
-* F key - Switch
+- [x] Space bar - Join and connect
+- [x] A key - Move left
+- [x] D key - Move tight
+- [x] W key - Jump
+- [ ] E key - Action
+- [ ] Q key - Save
+- [x] F key - Switch
 
 #### Keyboard Scheme - Player 2
-* Enter - Join and connect
-* Left arrow - Move left
-* Right arrow - Move tight
-* Up arrow - Jump
-* Shift key - Action
-* 0 numpad - Save
-* Control key - Switch
+- [x] Enter - Join and connect
+- [x] Left arrow - Move left
+- [x] Right arrow - Move tight
+- [x] Up arrow - Jump
+- [ ] Shift key - Action
+- [ ] 0 numpad - Save
+- [x] Control key - Switch
 
 ***
 
@@ -63,30 +63,30 @@ Player 2: *Placeholder*
 
 ***
 
-Two player characters controlled by a single person (by switching between them) or two people (one each)
+- [x] Two player characters controlled by a single person (by switching between them) or two people (one each)
 
-Platforms that form the level, static, moving, one-way...
+- [ ] Platforms that form the level, static, moving, one-way...
 
-Camera that stays in between both characters, or favours the active players
+- [x] Camera that stays in between both characters, or favours the active players
 
-Collectibles:
+- [ ] Collectibles:
 
-* Coins, all throughout, grab all to 100% the level
-* Tokens, ceramic collage pieces, a set number in each stage
-* Paper Boats, hidden pieces, one or more per level
-* Monument piece, the goal piece to collect per level
+  - [x] Coins, all throughout, grab all to 100% the level
+  - [ ] Tokens, ceramic collage pieces, a set number in each stage
+  - [ ] Paper Boats, hidden pieces, one or more per level
+  - [ ] Monument piece, the goal piece to collect per level
 
-Player GUI, player icon, name and coin tracker
+- [x] Player GUI, player icon, name and coin tracker
 
-Collectibles GUI, token, paper boats and monument pieces trackers
+- [ ] Collectibles GUI, token, paper boats and monument pieces trackers
 
-Main Menu
+- [ ] Main Menu
 
-Settings Menu
+- [ ] Settings Menu
 
-Pause menu
+- [ ] Pause menu
 
-Win menu
+- [ ] Win menu
 
 ***
 
@@ -96,10 +96,10 @@ Win menu
 
 To 100% a level you'll have to collect the collectibles dropped throughout the levels.
 
-* Coins, 250-1.000 point
-* Tokens, 2.500 points
-* Paper boats, 5.000 points
-* Monument piece, 10.000 points
+- [x] Coins, 250-1.000 point
+- [ ] Tokens, 2.500 points
+- [ ] Paper boats, 5.000 points
+- [ ] Monument piece, 10.000 points
 
 ***
 
@@ -107,9 +107,9 @@ To 100% a level you'll have to collect the collectibles dropped throughout the l
 
 ***
 
-When the game is loaded, try to load from a checkpoint tracker.
+- [ ] When the game is loaded, try to load from a checkpoint tracker.
 
-When the game is closed, save any collectibles gained and checkpoint position.
+- [ ] When the game is closed, save any collectibles gained and checkpoint position.
 
 ***
 
@@ -118,12 +118,12 @@ When the game is closed, save any collectibles gained and checkpoint position.
 ***
 
 Queue sounds for:
-* Background music loop per level
-* Collect sound per collectible
-* On button pressed sounds per action
-* Level 100% clear sound
-* Transition sound
-* Menu button sound, pressed, hover
+- [ ] Background music loop per level
+- [ ] Collect sound per collectible
+- [ ] On button pressed sounds per action
+- [ ] Level 100% clear sound
+- [ ] Transition sound
+- [ ] Menu button sound, pressed, hover
 
 ***
 
@@ -131,4 +131,5 @@ Queue sounds for:
 
 ***
 
-Player animations, jumping, falling, wall-sliding, walking, idle...
+- [ ] Player animations, jumping, falling, wall-sliding, walking, idle...
+- [ ] Collectible animations, idle, collected...
