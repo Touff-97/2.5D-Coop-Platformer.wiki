@@ -1,6 +1,6 @@
 ## Game Design Document
 
-Progress: 22/59 <br/> ![](https://us-central1-progress-markdown.cloudfunctions.net/progress/37)
+Progress: 22/59 <br/> ![](https://us-central1-progress-markdown.cloudfunctions.net/progress/44)
 
 *Placeholder* is a 2.5D, coop-platformer game inspired by:
 * [Fireboy and Watergirl](https://www.wikidata.org/wiki/Q71376572)
@@ -74,8 +74,8 @@ Progress: 22/59 <br/> ![](https://us-central1-progress-markdown.cloudfunctions.n
 - [ ] Collectibles:
 
   - [x] Coins, all throughout, grab all to 100% the level
-  - [ ] Tokens, ceramic collage pieces, a set number in each stage
-  - [ ] Paper Boats, hidden pieces, one or more per level
+  - [x] Tokens, ceramic collage pieces, a set number in each stage
+  - [x] Paper Boats, hidden pieces, one or more per level
   - [ ] Monument piece, the goal piece to collect per level
 
 - [x] Player GUI, player icon, name and coin tracker
@@ -99,8 +99,8 @@ Progress: 22/59 <br/> ![](https://us-central1-progress-markdown.cloudfunctions.n
 To 100% a level you'll have to collect the collectibles dropped throughout the levels.
 
 - [x] Coins, 250-1.000 point
-- [ ] Tokens, 2.500 points
-- [ ] Paper boats, 5.000 points
+- [x] Tokens, 2.500 points
+- [x] Paper boats, 5.000 points
 - [ ] Monument piece, 10.000 points
 
 ***
